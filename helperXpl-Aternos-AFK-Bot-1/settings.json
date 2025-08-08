@@ -1,0 +1,49 @@
+{
+  "bot-account": {
+    "username": "gemini_bot", 
+    "password": "",
+    "type": "offline"
+  },
+
+  "server": {
+    "ip": "helperXpl.aternos.me", 
+    "port": 23632,   
+    "version": "1.12.1"   
+  },
+  
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": ""
+    },
+
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false
+    },
+
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 60,
+
+      "messages": [
+        "AFKBot2 online! Type !help for commands",
+        "Ready to help with building, mining, and more!",
+        "Use !follow <name> to make me follow you!",
+        "Ask me anything about Minecraft!"
+      ]
+    },
+
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-recconect-delay": 30000
+  }
+}
